@@ -44,7 +44,7 @@ Featured Projects
 ---------------
 Coding Profiles
 
-» LeetCode: 732 Problems Solved
+» LeetCode: 743 Problems Solved
 » Global rank: 87,682
 » Contest Rating: 1384
 » Total active days: 313 days
