@@ -8,7 +8,7 @@ Connect With Me
 » GitHub        → https://github.com/sumandey7684
 » LinkedIn      → https://www.linkedin.com/in/sumandey7684
 » X / Twitter   → https://x.com/sumxnnn
-» Portfolio     → https://www.sumandey.tech
+» Portfolio     → https://www.sumandey.in
 » LeetCode      → https://leetcode.com/u/suman_dey/
 » Email         → sumandey7684@gmail.com
 
