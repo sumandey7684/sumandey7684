@@ -44,10 +44,10 @@ Featured Projects
 ---------------
 Coding Profiles
 
-» LeetCode: 770 Problems Solved
-» Global rank: 81,354
+» LeetCode: 772 Problems Solved
+» Global rank: 80,556
 » Contest Rating: 1384
-» Total active days: 333 days
+» Total active days: 334 days
 » Max streak: 154 days
 
 Thanks for stopping by! :)
